@@ -2,7 +2,7 @@
     "version": "2.0.0",
     "tasks": [
         {
-            "label": "Say Hello",
+            "label": "Guess number",
             "type": "shell",
             "command": "cargo run",
             "options": {
@@ -13,6 +13,32 @@
                 "isDefault": true,
             },
             "problemMatcher": []
-        }
+        },
+        {
+            "label": "Variables",
+            "type": "shell",
+            "command": "cargo run",
+            "options": {
+                "cwd": "${workspaceFolder}/variables"
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true,
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Control flow",
+            "type": "shell",
+            "command": "cargo run",
+            "options": {
+                "cwd": "${workspaceFolder}/control_flow"
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true,
+            },
+            "problemMatcher": []
+        },
     ]
 }
