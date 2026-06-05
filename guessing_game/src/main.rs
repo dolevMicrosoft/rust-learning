@@ -12,10 +12,9 @@ fn main() {
         let mut guess = String::new();
 
         io::stdin()
-            .read_line(&mut guess)
-            .expect("Failed to read line");
+            .read_line(&mut guess).expect("Couldn't get input");
 
-        let guess: u32 = match guess.trim().parse() {
+        let guess= match guess.trim().parse::<i32>() {
             Ok(num) => num,
             Err(_) => continue, 
         };
