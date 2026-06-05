@@ -2,11 +2,24 @@
     "version": "2.0.0",
     "tasks": [
         {
-            "label": "Say Hello",
+            "label": "guess game",
             "type": "shell",
             "command": "cargo run",
             "options": {
                 "cwd": "${workspaceFolder}/guessing_game"
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true,
+            },
+            "problemMatcher": []
+        },
+         {
+            "label": "control",
+            "type": "shell",
+            "command": "cargo run",
+            "options": {
+                "cwd": "${workspaceFolder}/control"
             },
             "group": {
                 "kind": "build",
